@@ -186,3 +186,5 @@
 # ~/.gitconfig.local に [user] name, email, [ghq] root 等を記述
 [include]
 	path = ~/.gitconfig.local
+[ghq]
+	root = ~/workspace

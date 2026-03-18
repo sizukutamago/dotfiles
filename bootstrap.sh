@@ -10,7 +10,6 @@ function doIt() {
 		--exclude "bootstrap.sh" \
 		--exclude "brew.sh" \
 		--exclude "README.md" \
-		--exclude ".claude" \
 		--exclude ".gitconfig.local.example" \
 		-avh --no-perms . ~;
 
